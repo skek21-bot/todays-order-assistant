@@ -1,0 +1,1 @@
+// The service worker enables an installable shell only. No customer data, orders, or API traffic are cached.\nself.addEventListener("install",()=>self.skipWaiting());\nself.addEventListener("activate",e=>e.waitUntil(self.clients.claim()));\n
